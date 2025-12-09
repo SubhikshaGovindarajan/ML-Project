@@ -1,0 +1,5 @@
+Model,R2_Score
+Linear Regression,0.6525962321717647
+Random Forest,0.9737701159103835
+Gradient Boosting,0.8071475837353757
+Voting Regressor,0.8606209584507878
